@@ -1,0 +1,6 @@
+@RS2Seminar.API_HostAddress = http://localhost:5007
+
+GET {{RS2Seminar.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
